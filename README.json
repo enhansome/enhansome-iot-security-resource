@@ -167,7 +167,7 @@
                 "open_issues": 103,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14755,
+                "stars": 14756,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:55.576Z"
@@ -188,7 +188,7 @@
                 "open_issues": 45,
                 "owner": "onekey-sec",
                 "repo": "unblob",
-                "stars": 2670,
+                "stars": 2671,
                 "topics": [
                   "archive",
                   "compression",
@@ -272,7 +272,7 @@
                 "open_issues": 20,
                 "owner": "e-m-b-a",
                 "repo": "emba",
-                "stars": 3784,
+                "stars": 3785,
                 "topics": [
                   "artificial-intelligence",
                   "binary-analysis",
@@ -427,7 +427,7 @@
                 "open_issues": 18,
                 "owner": "kimci86",
                 "repo": "bkcrack",
-                "stars": 2250,
+                "stars": 2251,
                 "topics": [
                   "attack",
                   "ciphertext",
@@ -475,7 +475,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:33:18.862Z",
+    "last_updated": "2026-11-29T02:39:57.521Z",
     "original_repository_info": {
       "archived": false,
       "description": "awesome iot exploit resource",
