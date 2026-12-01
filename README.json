@@ -167,7 +167,7 @@
                 "open_issues": 103,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14756,
+                "stars": 14757,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:55.576Z"
@@ -184,11 +184,11 @@
                 "id": 374917397,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T02:55:30Z",
+                "last_commit": "2026-12-01T10:08:57Z",
                 "open_issues": 49,
                 "owner": "onekey-sec",
                 "repo": "unblob",
-                "stars": 2671,
+                "stars": 2672,
                 "topics": [
                   "archive",
                   "compression",
@@ -268,11 +268,11 @@
                 "id": 290152313,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T00:36:21Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-01T08:42:29Z",
+                "open_issues": 17,
                 "owner": "e-m-b-a",
                 "repo": "emba",
-                "stars": 3788,
+                "stars": 3789,
                 "topics": [
                   "artificial-intelligence",
                   "binary-analysis",
@@ -338,7 +338,7 @@
                 "open_issues": 0,
                 "owner": "quarkslab",
                 "repo": "pyrrha",
-                "stars": 173,
+                "stars": 174,
                 "topics": [
                   "firmware-analysis",
                   "firmware-tools",
@@ -427,7 +427,7 @@
                 "open_issues": 18,
                 "owner": "kimci86",
                 "repo": "bkcrack",
-                "stars": 2252,
+                "stars": 2253,
                 "topics": [
                   "attack",
                   "ciphertext",
@@ -475,7 +475,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:58:27.349Z",
+    "last_updated": "2026-12-01T10:13:06.855Z",
     "original_repository_info": {
       "archived": false,
       "description": "awesome iot exploit resource",
