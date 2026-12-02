@@ -310,18 +310,18 @@
 
 ### Firmware Emulation
 
-* [firmadyne](https://github.com/firmadyne/firmadyne) ⭐ 2,131 | 🐛 107 | 🌐 Shell | 📅 2024-07-21
+* [firmadyne](https://github.com/firmadyne/firmadyne) ⭐ 2,132 | 🐛 107 | 🌐 Shell | 📅 2024-07-21
 
 ### Firmware Extraction
 
-* [binwalk](https://github.com/ReFirmLabs/binwalk) ⭐ 14,757 | 🐛 103 | 🌐 Rust | 📅 2026-08-11
-* [unblob](https://github.com/onekey-sec/unblob) ⭐ 2,672 | 🐛 49 | 🌐 Python | 📅 2026-12-01
-* [ofrak](https://github.com/redballoonsecurity/ofrak) ⭐ 2,089 | 🐛 162 | 🌐 Python | 📅 2026-11-04
+* [binwalk](https://github.com/ReFirmLabs/binwalk) ⭐ 14,761 | 🐛 103 | 🌐 Rust | 📅 2026-08-11
+* [unblob](https://github.com/onekey-sec/unblob) ⭐ 2,673 | 🐛 49 | 🌐 Python | 📅 2026-12-01
+* [ofrak](https://github.com/redballoonsecurity/ofrak) ⭐ 2,088 | 🐛 162 | 🌐 Python | 📅 2026-11-04
 * [firmware-mod-kit](https://github.com/rampageX/firmware-mod-kit) ⭐ 1,007 | 🐛 62 | 🌐 C | 📅 2026-02-17
 
 ### Firmware Analysis
 
-* [emba](https://github.com/e-m-b-a/emba) ⭐ 3,789 | 🐛 17 | 🌐 Shell | 📅 2026-12-01
+* [emba](https://github.com/e-m-b-a/emba) ⭐ 3,794 | 🐛 16 | 🌐 Shell | 📅 2026-12-01
 
 * [rbasefind](https://github.com/sgayou/rbasefind) ⭐ 376 | 🐛 1 | 🌐 Rust | 📅 2020-09-27
 
@@ -367,4 +367,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

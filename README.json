@@ -139,7 +139,7 @@
                 "open_issues": 107,
                 "owner": "firmadyne",
                 "repo": "firmadyne",
-                "stars": 2131,
+                "stars": 2132,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:55.576Z"
@@ -167,7 +167,7 @@
                 "open_issues": 103,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14757,
+                "stars": 14761,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:55.576Z"
@@ -188,7 +188,7 @@
                 "open_issues": 49,
                 "owner": "onekey-sec",
                 "repo": "unblob",
-                "stars": 2672,
+                "stars": 2673,
                 "topics": [
                   "archive",
                   "compression",
@@ -215,7 +215,7 @@
                 "open_issues": 162,
                 "owner": "redballoonsecurity",
                 "repo": "ofrak",
-                "stars": 2089,
+                "stars": 2088,
                 "topics": [
                   "ctf",
                   "firmware",
@@ -268,11 +268,11 @@
                 "id": 290152313,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T08:42:29Z",
-                "open_issues": 17,
+                "last_commit": "2026-12-01T15:14:59Z",
+                "open_issues": 16,
                 "owner": "e-m-b-a",
                 "repo": "emba",
-                "stars": 3789,
+                "stars": 3794,
                 "topics": [
                   "artificial-intelligence",
                   "binary-analysis",
@@ -475,7 +475,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:13:06.855Z",
+    "last_updated": "2026-12-02T17:02:08.239Z",
     "original_repository_info": {
       "archived": false,
       "description": "awesome iot exploit resource",
